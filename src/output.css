@@ -524,6 +524,9 @@
     .dark\:bg-black {
       background-color: var(--color-black);
     }
+    .dark\:bg-white {
+      background-color: var(--color-white);
+    }
     .dark\:text-indigo-300 {
       color: var(--color-indigo-300);
     }
