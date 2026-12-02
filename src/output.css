@@ -509,10 +509,23 @@
     .sm\:flex-row {
       flex-direction: row;
     }
+    .sm\:text-left {
+      text-align: left;
+    }
+    .sm\:text-5xl {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
   }
   @media (prefers-color-scheme: dark) {
     .dark\:bg-black {
       background-color: var(--color-black);
+    }
+    .dark\:text-indigo-300 {
+      color: var(--color-indigo-300);
+    }
+    .dark\:text-slate-400 {
+      color: var(--color-slate-400);
     }
     .dark\:text-white {
       color: var(--color-white);
