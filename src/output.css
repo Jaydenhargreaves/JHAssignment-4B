@@ -503,6 +503,12 @@
     .sm\:hidden {
       display: none;
     }
+    .sm\:w-1\/2 {
+      width: calc(1 / 2 * 100%);
+    }
+    .sm\:flex-row {
+      flex-direction: row;
+    }
   }
   @media (prefers-color-scheme: dark) {
     .dark\:bg-black {
